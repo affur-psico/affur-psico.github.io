@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Propuestas para cambiar cómo trabajamos — AFFUR Psicología</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./Propuestas — AFFUR Psicología_2026_07_17_files/css2" rel="stylesheet">
+<style>
+
+/* ═══════════════════ RESET / BASE ═══════════════════ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+
+:root{
+  --blk:#0f0f0f;
+  --crm:#f4f1eb;
+  --b1:#ece7de;
+  --b2:#ddd7cc;
+  --b3:#cfc8ba;
+  --b4:#e5dfd4;
+  --red:#d93420;
+  --rdk:#a8280f;
+  --gry:#6a6a6a;
+  --lgt:#b8b4ac;
+  --body-clr:#2a2520;
+  --border:rgba(0,0,0,.1);
+  --border-strong:rgba(0,0,0,.18);
+  --fns:'IBM Plex Sans',sans-serif;
+  --fnr:'IBM Plex Serif',serif;
+  --max:760px;
+}
+
+body{
+  background:var(--crm);
+  color:var(--body-clr);
+  font-family:var(--fns);
+  font-size:16px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.5rem}
+
+/* ═══════════════════ STICKY TOPBAR ═══════════════════ */
+.topbar{
+  position:sticky;top:0;z-index:200;
+  background:var(--blk);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.7rem 1.5rem;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.topbar-logo{
+  font-family:var(--fns);
+  font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--lgt);
+}
+.topbar-link{
+  font-family:var(--fns);
+  font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--red);text-decoration:none;opacity:.85;transition:opacity .15s;
+}
+.topbar-link:hover{opacity:1}
+
+/* ═══════════════════ COVER ═══════════════════ */
+.cover{background:var(--blk);padding:5rem 1.5rem 4.5rem}
+.cover-kicker{
+  font-family:var(--fns);
+  font-size:.6rem;letter-spacing:.25em;text-transform:uppercase;
+  color:rgba(255,255,255,.4);display:block;margin-bottom:1.2rem;
+}
+.cover h1{
+  font-family:var(--fnr);
+  font-size:clamp(2rem,7vw,3.3rem);
+  font-weight:300;line-height:1.08;letter-spacing:-.02em;
+  color:var(--crm);margin-bottom:.6rem;
+}
+.cover-rule{width:2rem;height:1px;background:var(--red);margin:1.2rem 0 1.3rem}
+.cover-bajada{
+  font-family:var(--fnr);
+  font-size:clamp(1rem,2.6vw,1.25rem);
+  font-weight:300;font-style:italic;
+  color:rgba(255,255,255,.62);max-width:44ch;line-height:1.5;
+}
+.cover-lead{
+  margin-top:1.8rem;
+  font-size:.92rem;line-height:1.75;
+  color:rgba(255,255,255,.5);max-width:52ch;
+}
+.cover-meta{
+  margin-top:2.5rem;
+  font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;
+  color:rgba(255,255,255,.3);
+}
+
+/* ═══════════════════ INTRO ═══════════════════ */
+.intro{background:var(--b1);padding:3rem 1.5rem;border-bottom:1px solid var(--border-strong)}
+.intro .wrap{padding:0}
+.intro p{font-size:.97rem;line-height:1.8;color:var(--body-clr)}
+.intro p+p{margin-top:.9em}
+
+/* ═══════════════════ MAPA — tarjetas de ejes ═══════════════════ */
+.mapa{background:var(--crm);padding:3.2rem 1.5rem 2.8rem}
+.mapa .wrap{padding:0}
+.sec-label{
+  font-family:var(--fns);
+  font-size:.58rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--rdk);display:block;margin-bottom:.9rem;
+}
+.mapa h2{
+  font-family:var(--fnr);
+  font-size:clamp(1.15rem,3.5vw,1.55rem);
+  font-weight:300;letter-spacing:-.01em;
+  color:var(--blk);margin-bottom:1.8rem;
+}
+.mapa-grid{
+  display:grid;grid-template-columns:1fr;gap:1px;
+  background:var(--border-strong);
+  border:1px solid var(--border-strong);
+}
+@media(min-width:640px){
+  .mapa-grid{grid-template-columns:1fr 1fr}
+}
+.mapa-card{
+  background:var(--crm);
+  padding:1.6rem 1.5rem;
+  text-decoration:none;color:inherit;
+  display:flex;flex-direction:column;gap:.5rem;
+  transition:background .15s;
+}
+.mapa-card:hover{background:var(--b1)}
+.mapa-card .mc-num{
+  font-family:var(--fns);
+  font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--rdk);
+}
+.mapa-card .mc-title{
+  font-family:var(--fnr);
+  font-size:1.15rem;font-weight:300;line-height:1.25;
+  color:var(--blk);
+}
+.mapa-card .mc-problem{
+  font-size:.82rem;line-height:1.6;color:var(--gry);
+  margin-top:.15rem;
+}
+.mapa-card .mc-arrow{
+  font-size:.8rem;line-height:1.6;color:var(--rdk);
+  margin-top:.35rem;font-style:italic;font-family:var(--fnr);
+}
+
+/* ═══════════════════ EJE — separador ═══════════════════ */
+.eje-sep{background:var(--blk);padding:3.3rem 1.5rem 2.8rem}
+.eje-sep .wrap{padding:0}
+.eje-kicker{
+  font-family:var(--fns);
+  font-size:.58rem;letter-spacing:.25em;text-transform:uppercase;
+  color:rgba(255,255,255,.4);display:block;margin-bottom:.9rem;
+}
+.eje-sep h2{
+  font-family:var(--fnr);
+  font-size:clamp(1.6rem,5vw,2.35rem);
+  font-weight:300;line-height:1.12;letter-spacing:-.02em;
+  color:var(--crm);
+}
+.eje-rule{width:1.8rem;height:1px;background:var(--red);margin-top:1.1rem}
+
+/* ═══════════════════ EJE — cuerpo ═══════════════════ */
+.eje-body{padding:2.6rem 1.5rem 3rem}
+.eje-body .wrap{padding:0}
+.eje-body.t1{background:var(--b1)}
+.eje-body.t2{background:var(--b2)}
+.eje-body.t3{background:var(--b3)}
+.eje-body.t4{background:var(--b4)}
+
+/* "¿Qué queremos cambiar?" block */
+.qqc{
+  border-left:3px solid var(--rdk);
+  background:rgba(255,255,255,.4);
+  padding:1.5rem 1.6rem;
+  margin-bottom:2.4rem;
+}
+.qqc .block-label{
+  font-family:var(--fns);
+  font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--rdk);display:block;margin-bottom:.7rem;
+}
+.qqc p{font-size:.95rem;line-height:1.78;color:var(--body-clr)}
+.qqc p+p{margin-top:.85em}
+.qqc strong{font-weight:500;color:var(--rdk)}
+
+/* sub-bloque dentro de un eje */
+.subblock{margin-bottom:2.2rem}
+.subblock:last-child{margin-bottom:0}
+.subblock h3{
+  font-family:var(--fnr);
+  font-size:clamp(1.05rem,2.8vw,1.3rem);
+  font-weight:400;letter-spacing:-.01em;
+  color:var(--blk);margin-bottom:.7rem;
+}
+.subblock > p{
+  font-size:.92rem;line-height:1.75;color:var(--body-clr);
+  margin-bottom:1.1rem;
+}
+.subblock > p + p{margin-top:.7em;margin-bottom:1.1rem}
+
+/* Caja de medidas */
+.medidas-box{
+  background:var(--crm);
+  border:1px solid var(--border-strong);
+  padding:1.3rem 1.4rem 1.4rem;
+}
+.medidas-box .mb-title{
+  font-family:var(--fns);
+  font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--gry);display:block;margin-bottom:.9rem;
+  padding-bottom:.6rem;border-bottom:1px solid var(--border);
+}
+.medidas-list{list-style:none}
+.medidas-list li{
+  position:relative;
+  padding:.5rem 0 .5rem 1.3rem;
+  font-size:.89rem;line-height:1.65;
+  color:var(--body-clr);
+  border-bottom:1px solid var(--border);
+}
+.medidas-list li:last-child{border-bottom:none}
+.medidas-list li::before{
+  content:'—';position:absolute;left:0;
+  color:var(--rdk);font-family:var(--fns);
+}
+@media(min-width:700px){
+  .medidas-list.long{column-count:2;column-gap:2rem}
+  .medidas-list.long li{break-inside:avoid}
+}
+
+/* volver al mapa */
+.back-link-wrap{
+  max-width:var(--max);margin:0 auto;
+  padding:2rem 1.5rem 0;
+  display:flex;justify-content:flex-end;
+}
+.back-link{
+  font-family:var(--fns);
+  font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--gry);text-decoration:none;opacity:.75;
+  transition:opacity .15s,color .15s;
+}
+.back-link:hover{opacity:1;color:var(--rdk)}
+
+/* ═══════════════════ PULL QUOTE (pausa) ═══════════════════ */
+.pull{
+  background:var(--blk);
+  padding:3.4rem 1.5rem;
+  text-align:center;
+}
+.pull .wrap{padding:0}
+.pull-q{
+  font-family:var(--fnr);
+  font-size:clamp(1.25rem,3.6vw,1.85rem);
+  font-weight:300;font-style:italic;line-height:1.4;
+  color:var(--crm);max-width:38ch;margin:0 auto;
+}
+.pull-rule{width:1.6rem;height:1px;background:var(--red);margin:1.3rem auto 0}
+
+/* ═══════════════════ CIERRE ═══════════════════ */
+.cierre{background:var(--blk);padding:4rem 1.5rem 3.5rem;text-align:left}
+.cierre .wrap{padding:0}
+.cierre-kicker{
+  font-family:var(--fns);
+  font-size:.6rem;letter-spacing:.25em;text-transform:uppercase;
+  color:rgba(255,255,255,.4);display:block;margin-bottom:1.2rem;
+}
+.cierre h2{
+  font-family:var(--fnr);
+  font-size:clamp(1.5rem,4.5vw,2.1rem);
+  font-weight:300;line-height:1.2;letter-spacing:-.015em;
+  color:var(--crm);margin-bottom:1.2rem;max-width:22ch;
+}
+.cierre p{
+  font-size:.94rem;line-height:1.8;
+  color:rgba(255,255,255,.62);max-width:56ch;
+}
+.cierre p+p{margin-top:.9em}
+.cierre-rule{width:2rem;height:1px;background:var(--red);margin:1.6rem 0}
+.cierre-final{
+  font-family:var(--fnr);
+  font-size:clamp(1.05rem,2.6vw,1.3rem);
+  font-style:italic;font-weight:300;
+  color:var(--crm);margin-top:1.8rem;max-width:34ch;
+}
+
+/* ═══════════════════ FOOTER ═══════════════════ */
+footer{background:var(--blk);padding:2.2rem 1.5rem 3rem;text-align:center;border-top:1px solid rgba(255,255,255,.08)}
+footer p{
+  font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;
+  color:rgba(255,255,255,.32);line-height:2;
+}
+
+/* ═══════════════════ MOBILE ═══════════════════ */
+@media(max-width:480px){
+  .cover{padding:3.5rem 1.25rem 3.3rem}
+  .intro{padding:2.4rem 1.25rem}
+  .mapa{padding:2.6rem 1.25rem 2.2rem}
+  .eje-sep{padding:2.6rem 1.25rem 2.3rem}
+  .eje-body{padding:2.2rem 1.25rem 2.4rem}
+  .qqc{padding:1.3rem 1.25rem;margin-bottom:2rem}
+  .medidas-box{padding:1.15rem 1.15rem 1.25rem}
+  .pull{padding:2.8rem 1.25rem}
+  .cierre{padding:3.2rem 1.25rem 3rem}
+  .back-link-wrap{padding:1.6rem 1.25rem 0}
+  .mapa-card{padding:1.4rem 1.25rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════ TOPBAR ═══════════════════ -->
+<div class="topbar">
+  <span class="topbar-logo">AFFUR Psicología · Agenda 2026</span>
+  <a class="topbar-link" href="#mapa">Mapa ↑</a>
+</div>
+
+<!-- ═══════════════════ PORTADA ═══════════════════ -->
+<section class="cover">
+  <div class="wrap">
+    <span class="cover-kicker">De la encuesta a la agenda</span>
+    <h1>Propuestas para<br>cambiar cómo<br>trabajamos</h1>
+    <div class="cover-rule"></div>
+    <p class="cover-bajada">Una agenda para seguir pensando y discutir.</p>
+    <p class="cover-lead">A partir del relevamiento sobre condiciones de trabajo del colectivo de AFFUR Psicología, estas propuestas organizan una agenda de trabajo construida desde las experiencias de las y los trabajadores.</p>
+    <p class="cover-meta">AFFUR · Facultad de Psicología · 2026</p>
+  </div>
+</section>
+
+<!-- ═══════════════════ INTRO ═══════════════════ -->
+<section class="intro">
+  <div class="wrap">
+    <p>Este relevamiento se hizo para construir una agenda de trabajo que podamos discutir con el respaldo de nuestras experiencias.</p>
+    <p>Muchas de las situaciones que aparecen son el resultado de procesos acumulados en el tiempo, no de una única gestión ni de decisiones individuales. Por eso, las propuestas requieren miradas distintas y decisiones en varios niveles.</p>
+    <p>Lo que sigue organiza esas situaciones en cinco ejes de trabajo. Cada eje parte de una pregunta simple —¿qué queremos cambiar?— y presenta propuestas para avanzar en esa dirección.</p>
+  </div>
+</section>
+
+<!-- ═══════════════════ MAPA GENERAL ═══════════════════ -->
+<section class="mapa" id="mapa">
+  <div class="wrap">
+    <span class="sec-label">Mapa general</span>
+    <h2>Cinco ejes de trabajo</h2>
+    <div class="mapa-grid">
+
+      <a class="mapa-card" href="#eje1">
+        <span class="mc-num">Eje 1</span>
+        <span class="mc-title">Corresponsabilidad en los cuidados</span>
+        <span class="mc-problem">El cuidado se resuelve con recursos personales y buena voluntad, no con una política institucional.</span>
+        <span class="mc-arrow">→ que la institución lo asuma como parte de las condiciones de trabajo</span>
+      </a>
+
+      <a class="mapa-card" href="#eje2">
+        <span class="mc-num">Eje 2</span>
+        <span class="mc-title">Formación y desarrollo laboral</span>
+        <span class="mc-problem">Formarse también es parte del trabajo.</span>
+        <span class="mc-arrow">→ que la formación pueda desarrollarse como parte de la vida laboral</span>
+      </a>
+
+      <a class="mapa-card" href="#eje3">
+        <span class="mc-num">Eje 3</span>
+        <span class="mc-title">Cargos, funciones y organización del trabajo</span>
+        <span class="mc-problem">El trabajo cambió, pero los cargos y perfiles muchas veces no acompañaron ese cambio.</span>
+        <span class="mc-arrow">→ que los cargos reflejen las tareas que efectivamente se realizan</span>
+      </a>
+
+      <a class="mapa-card" href="#eje4">
+        <span class="mc-num">Eje 4</span>
+        <span class="mc-title">Recursos para el trabajo</span>
+        <span class="mc-problem">Faltan personas, espacios adecuados y condiciones materiales básicas en distintos sectores.</span>
+        <span class="mc-arrow">→ equipos acordes a las tareas y condiciones materiales dignas</span>
+      </a>
+
+      <a class="mapa-card" href="#eje5">
+        <span class="mc-num">Eje 5</span>
+        <span class="mc-title">Espacios colectivos y organización del trabajo</span>
+        <span class="mc-problem">En varios sectores se redujeron los espacios para conversar sobre el trabajo y construir acuerdos colectivos.</span>
+        <span class="mc-arrow">→ recuperar espacios institucionales para pensar el trabajo entre quienes lo realizan</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     EJE 1 — CORRESPONSABILIDAD EN LOS CUIDADOS
+══════════════════════════════════════ -->
+<div id="eje1">
+  <div class="eje-sep">
+    <div class="wrap">
+      <span class="eje-kicker">Eje 1</span>
+      <h2>Corresponsabilidad<br>en los cuidados</h2>
+      <div class="eje-rule"></div>
+    </div>
+  </div>
+
+  <div class="eje-body t1">
+    <div class="wrap">
+
+      <div class="qqc">
+        <span class="block-label">¿Qué queremos cambiar?</span>
+        <p>Las responsabilidades de cuidado se resuelven, en gran medida, con recursos personales. Frente a una situación de cuidado, las personas recurren a licencias existentes, acuerdos particulares, cambios de horario o estrategias individuales para compatibilizar el trabajo con sus responsabilidades familiares.</p>
+        <p>Aunque la institución cuenta con herramientas que en algunos casos permiten dar respuesta a estas situaciones, no existe una política de corresponsabilidad en los cuidados. Como resultado, situaciones similares pueden resolverse de manera diferente según el sector, la jefatura o las posibilidades de negociación de cada persona.</p>
+        <p>Muchas de estas respuestas terminan resolviéndose gracias a la solidaridad entre compañeras y compañeros o a acuerdos informales dentro de los equipos. Ese compromiso es valioso, pero no debería sustituir las responsabilidades de la institución. Cuando el cuidado depende exclusivamente de la buena voluntad de las personas, las soluciones se vuelven desiguales, inciertas y difíciles de sostener en el tiempo.</p>
+        <p><strong>El desafío es avanzar hacia una política institucional de corresponsabilidad</strong> que reconozca que el cuidado no es únicamente un asunto privado. También forma parte de las condiciones que hacen posible el trabajo y, por lo tanto, requiere herramientas, criterios y recursos que permitan asumir esa responsabilidad de manera compartida.</p>
+      </div>
+
+      <div class="subblock">
+        <h3>Construir herramientas para una política de corresponsabilidad</h3>
+        <p>Construir una política de corresponsabilidad implica generar respuestas que contemplen tanto las necesidades de quienes requieren tiempo para cuidar como las de quienes sostienen el funcionamiento del servicio mientras esas personas se encuentran cuidando.</p>
+        <div class="medidas-box">
+          <span class="mb-title">Medidas que podrían impulsarse</span>
+          <ul class="medidas-list long">
+            <li>Crear una licencia específica para responsabilidades de cuidado.</li>
+            <li>Mientras no exista una licencia específica, habilitar el uso de las licencias especiales para situaciones de cuidado, definiendo criterios comunes para su aplicación.</li>
+            <li>Establecer mecanismos para reconocer y compensar el trabajo de quienes asumen las tareas durante esas ausencias, ya sea mediante horas extras pagas, compensación horaria u otras modalidades.</li>
+            <li>Establecer criterios comunes para los cambios de horario vinculados a responsabilidades de cuidado.</li>
+            <li>Consolidar el espacio de cuidados para hijas e hijos de funcionarias, funcionarios y estudiantes durante las vacaciones, dotándolo de recursos institucionales que permitan sostenerlo en el tiempo y explorando modalidades que reconozcan el trabajo de cuidados.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subblock">
+        <h3>Organizar el trabajo para sostener la corresponsabilidad</h3>
+        <p>Una política de cuidados también requiere revisar cómo se organiza el trabajo. Si las tareas simplemente se trasladan al resto del equipo sin planificación ni recursos, el problema solo pasó a otro lugar.</p>
+        <div class="medidas-box">
+          <span class="mb-title">Medidas que podrían impulsarse</span>
+          <ul class="medidas-list">
+            <li>Definir criterios para la redistribución de tareas cuando una persona se ausente por responsabilidades de cuidado.</li>
+            <li>Explorar la creación de un banco de horas por cuidados que permita devolver ese tiempo cuando quienes cubrieron esas tareas también lo necesiten.</li>
+            <li>Incorporar refuerzos temporales cuando existan ausencias prolongadas.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subblock">
+        <h3>Sostener una política de corresponsabilidad</h3>
+        <p>Toda política necesita ser evaluada para conocer su alcance, identificar dificultades y ajustar las respuestas cuando sea necesario. Incorporar la dimensión de los cuidados a la gestión también implica producir información que permita comprender cómo se ejercen estos derechos, cómo se implementan las medidas adoptadas y qué desafíos persisten.</p>
+        <p>Producir esa información también requiere trabajo. Relevar, sistematizar y analizar datos demanda tiempo, capacidades y recursos humanos. Si la institución decide avanzar hacia una política de corresponsabilidad, también deberá prever quiénes asumirán esas tareas y con qué recursos, evitando trasladar nuevas responsabilidades a los equipos, que ya trabajan con sobrecarga.</p>
+        <div class="medidas-box">
+          <span class="mb-title">Medidas que podrían impulsarse</span>
+          <ul class="medidas-list long">
+            <li>Incorporar indicadores sobre cuidados en la gestión de las condiciones de trabajo.</li>
+            <li>Producir información periódica sobre el uso de licencias, cambios de horario y otras medidas vinculadas a las responsabilidades de cuidado.</li>
+            <li>Asignar los recursos humanos necesarios para relevar, sistematizar y analizar esa información como parte de la gestión institucional.</li>
+            <li>Utilizar esa información para evaluar y revisar la política institucional de corresponsabilidad.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="back-link-wrap">
+    <a class="back-link" href="#mapa">↑ Volver al mapa</a>
+  </div>
+</div>
+
+<!-- PAUSA -->
+<div class="pull">
+  <div class="wrap">
+    <p class="pull-q">El cuidado no es únicamente un asunto privado. También forma parte de las condiciones que hacen posible el trabajo.</p>
+    <div class="pull-rule"></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     EJE 2 — FORMACIÓN Y DESARROLLO LABORAL
+══════════════════════════════════════ -->
+<div id="eje2">
+  <div class="eje-sep">
+    <div class="wrap">
+      <span class="eje-kicker">Eje 2</span>
+      <h2>Formación y desarrollo laboral</h2>
+      <div class="eje-rule"></div>
+    </div>
+  </div>
+
+  <div class="eje-body t2">
+    <div class="wrap">
+
+      <div class="qqc">
+        <span class="block-label">¿Qué queremos cambiar?</span>
+        <p>El relevamiento mostró que el acceso a la formación no siempre se da en las mismas condiciones. Mientras algunas personas pueden realizar actividades de capacitación dentro de su jornada laboral, otras deben hacerlo fuera de horario o utilizar licencias para poder asistir. También aparecen diferencias en el reconocimiento del tiempo destinado a la formación y dificultades para sostener trayectorias formativas más extensas, como los posgrados.</p>
+        <p>Estas diferencias hacen que las posibilidades de formación dependan muchas veces del sector donde se trabaja o de cómo se resuelven estas situaciones en cada equipo. <strong>El desafío es generar condiciones más equitativas para que la formación pueda desarrollarse como parte de la vida laboral.</strong></p>
+      </div>
+
+      <div class="subblock">
+        <h3>Formación durante la jornada de trabajo</h3>
+        <p>Hay una política institucional que promueve que las actividades de formación puedan realizarse dentro de la jornada laboral cuando las necesidades del servicio lo permitan. Sin embargo, el relevamiento mostró que este criterio no siempre se aplica de la misma manera en todos los sectores.</p>
+        <div class="medidas-box">
+          <span class="mb-title">Medidas que podrían impulsarse</span>
+          <ul class="medidas-list">
+            <li>Garantizar que las actividades de formación puedan realizarse dentro de la jornada de trabajo cuando las características del servicio lo permitan.</li>
+            <li>Definir criterios claros para reconocer la formación realizada fuera del horario laboral.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subblock">
+        <h3>Formación de posgrado</h3>
+        <p>Las trayectorias de formación de posgrado presentan características que no siempre encuentran respuesta en la normativa vigente. Esto genera dificultades para compatibilizar procesos formativos de larga duración con las responsabilidades laborales.</p>
+        <div class="medidas-box">
+          <span class="mb-title">Medidas que podrían impulsarse</span>
+          <ul class="medidas-list">
+            <li>Promover la modificación de la Ordenanza de Licencias para incorporar mecanismos que contemplen las trayectorias de formación de posgrado.</li>
+            <li>Analizar cómo otros servicios de la Universidad de la República, aplicando la misma normativa, han generado criterios que permitan compatibilizar el trabajo con la formación de posgrado y evaluar su posible implementación en la Facultad.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="back-link-wrap">
+    <a class="back-link" href="#mapa">↑ Volver al mapa</a>
+  </div>
+</div>
+
+<!-- PAUSA -->
+<div class="pull">
+  <div class="wrap">
+    <p class="pull-q">La formación también es una condición de trabajo.</p>
+    <div class="pull-rule"></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     EJE 3 — CARGOS, FUNCIONES Y ORGANIZACIÓN DEL TRABAJO
+══════════════════════════════════════ -->
+<div id="eje3">
+  <div class="eje-sep">
+    <div class="wrap">
+      <span class="eje-kicker">Eje 3</span>
+      <h2>Cargos, funciones y<br>organización del trabajo</h2>
+      <div class="eje-rule"></div>
+    </div>
+  </div>
+
+  <div class="eje-body t3">
+    <div class="wrap">
+
+      <div class="qqc">
+        <span class="block-label">¿Qué queremos cambiar?</span>
+        <p>Las reuniones realizadas durante el relevamiento mostraron que, en varios sectores, el trabajo cambió significativamente durante los últimos años. Se incorporaron nuevas tareas, aumentó la complejidad de algunas funciones y aparecieron responsabilidades que no siempre encuentran un correlato en los perfiles de cargo, en los grados o en las descripciones de tareas existentes.</p>
+        <p>Esta situación fue especialmente visible en las Secretarías, donde las transformaciones del trabajo exigieron que muchas personas desarrollaran nuevos conocimientos y asumieran funciones que exceden las previstas originalmente para sus cargos.</p>
+        <p>En algunos sectores este desfasaje ya había sido identificado por la propia institución. Se iniciaron procesos de elaboración y revisión de descripciones de cargo que, sin embargo, no llegaron a consolidarse ni a traducirse en cambios concretos.</p>
+      </div>
+
+      <div class="subblock">
+        <h3>Actualizar los cargos a la realidad del trabajo</h3>
+        <p><strong>Cuando las funciones cambian y los cargos permanecen iguales, la organización pierde capacidad para reconocer el trabajo que efectivamente realizan las personas</strong> y para planificar adecuadamente su desarrollo.</p>
+        <div class="medidas-box">
+          <span class="mb-title">Medidas que podrían impulsarse</span>
+          <ul class="medidas-list long">
+            <li>Retomar el proceso de revisión y actualización de las descripciones de cargo.</li>
+            <li>Actualizar las tareas efectivamente desarrolladas en las Secretarías.</li>
+            <li>Revisar los perfiles de cargo para adecuarlos a las funciones que actualmente se realizan.</li>
+            <li>Evaluar la correspondencia entre las tareas efectivamente desarrolladas y el grado de los cargos.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subblock">
+        <h3>Generar espacios de coordinación entre Secretarías</h3>
+        <p>Las reuniones mostraron que muchas de las dificultades que enfrentan las Secretarías son compartidas. Contar con espacios de coordinación permitiría intercambiar experiencias, construir criterios comunes y generar respuestas colectivas frente a problemas similares.</p>
+        <div class="medidas-box">
+          <span class="mb-title">Medidas que podrían impulsarse</span>
+          <ul class="medidas-list">
+            <li>Crear una instancia permanente de coordinación entre Secretarías.</li>
+            <li>Promover espacios periódicos de intercambio sobre la organización del trabajo y las dificultades comunes.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subblock">
+        <h3>Acompañar la incorporación de nuevas personas</h3>
+        <p>En algunos sectores, quienes ingresan deben asumir rápidamente tareas complejas que requieren experiencia acumulada y conocimiento de los procesos de trabajo.</p>
+        <div class="medidas-box">
+          <span class="mb-title">Medidas que podrían impulsarse</span>
+          <ul class="medidas-list">
+            <li>Evitar que las personas de reciente ingreso deban asumir en soledad tareas que requieren experiencia acumulada.</li>
+            <li>Generar instancias de acompañamiento durante los primeros meses de trabajo que favorezcan la transmisión de conocimientos y la integración a los equipos.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="back-link-wrap">
+    <a class="back-link" href="#mapa">↑ Volver al mapa</a>
+  </div>
+</div>
+
+<!-- PAUSA -->
+<div class="pull">
+  <div class="wrap">
+    <p class="pull-q">Cuando el trabajo cambia, los cargos también deberían cambiar.</p>
+    <div class="pull-rule"></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     EJE 4 — RECURSOS PARA EL TRABAJO
+══════════════════════════════════════ -->
+<div id="eje4">
+  <div class="eje-sep">
+    <div class="wrap">
+      <span class="eje-kicker">Eje 4</span>
+      <h2>Recursos para el trabajo</h2>
+      <div class="eje-rule"></div>
+    </div>
+  </div>
+
+  <div class="eje-body t4">
+    <div class="wrap">
+
+      <div class="qqc">
+        <span class="block-label">¿Qué queremos cambiar?</span>
+        <p>El relevamiento mostró que las condiciones en las que se desarrolla el trabajo dependen también de los recursos disponibles para llevarlo adelante. En distintos sectores aparecieron referencias a equipos insuficientes, cargos vacantes, dificultades de infraestructura y carencias en algunos recursos de uso cotidiano.</p>
+        <p>Estas situaciones no afectan a todos los sectores de la misma manera, pero aumentan la sobrecarga de trabajo, dificultan la organización de las tareas y condicionan la calidad del servicio.</p>
+        <p>Abordar estos problemas implica pensar los recursos para el trabajo en un sentido amplio: contar con las personas necesarias para desarrollar las tareas, disponer de espacios adecuados y asegurar las condiciones materiales que requiere el trabajo cotidiano.</p>
+      </div>
+
+      <div class="subblock">
+        <h3>Asegurar equipos de trabajo acordes a las necesidades</h3>
+        <p>La organización del trabajo requiere contar con equipos acordes a las tareas que deben desarrollarse. Cuando existen cargos vacantes sin cubrir o la dotación resulta insuficiente, la sobrecarga termina distribuyéndose entre quienes permanecen en el sector.</p>
+        <div class="medidas-box">
+          <span class="mb-title">Medidas que podrían impulsarse</span>
+          <ul class="medidas-list">
+            <li>Analizar los cargos vacantes existentes y el impacto que su falta de provisión tiene en el funcionamiento de los distintos sectores.</li>
+            <li>Revisar la distribución de tareas cuando los equipos resulten insuficientes y se generen situaciones de sobrecarga.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subblock">
+        <h3>Mejorar las condiciones materiales de trabajo</h3>
+        <p>Las condiciones materiales también forman parte de las condiciones laborales. Cuando el trabajo cambia, los cargos también deberían cambiar.</p>
+        <div class="medidas-box">
+          <span class="mb-title">Medidas que podrían impulsarse</span>
+          <ul class="medidas-list long">
+            <li>Resolver la insuficiencia de baños para trabajadoras y trabajadores.</li>
+            <li>Ampliar los espacios destinados a la alimentación durante la jornada de trabajo.</li>
+            <li>Adecuar los vestuarios de quienes trabajan en Servicios Generales.</li>
+            <li>Revisar la calidad de la ropa de trabajo que se entrega a quienes la utilizan.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subblock">
+        <h3>Incorporar una perspectiva de cuidados en la implementación del teletrabajo</h3>
+        <p>La Universidad de la República aprobó un régimen de teletrabajo cuya implementación deberá definirse en cada servicio. Esa discusión constituye una oportunidad para incorporar, desde el inicio, una perspectiva de corresponsabilidad en los cuidados.</p>
+        <div class="medidas-box">
+          <span class="mb-title">Medidas que podrían impulsarse</span>
+          <ul class="medidas-list">
+            <li>Analizar la implementación del régimen de teletrabajo desde una perspectiva de corresponsabilidad en los cuidados.</li>
+            <li>Promover criterios que contemplen las responsabilidades de cuidado en la organización del teletrabajo.</li>
+            <li>Impulsar que la reglamentación preserve condiciones de previsibilidad para quienes organizan las tareas de cuidado en función de esta modalidad.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="back-link-wrap">
+    <a class="back-link" href="#mapa">↑ Volver al mapa</a>
+  </div>
+</div>
+
+<!-- PAUSA -->
+<div class="pull">
+  <div class="wrap">
+    <p class="pull-q">Las condiciones materiales también organizan el trabajo cotidiano.</p>
+    <div class="pull-rule"></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     EJE 5 — ESPACIOS COLECTIVOS Y ORGANIZACIÓN DEL TRABAJO
+══════════════════════════════════════ -->
+<div id="eje5">
+  <div class="eje-sep">
+    <div class="wrap">
+      <span class="eje-kicker">Eje 5</span>
+      <h2>Espacios colectivos y<br>organización del trabajo</h2>
+      <div class="eje-rule"></div>
+    </div>
+  </div>
+
+  <div class="eje-body t1">
+    <div class="wrap">
+
+      <div class="qqc">
+        <span class="block-label">¿Qué queremos cambiar?</span>
+        <p>El relevamiento mostró que los espacios para conversar sobre el trabajo se fueron reduciendo en varios sectores.</p>
+        <p>Algunas reuniones dejaron de realizarse y muchas situaciones comenzaron a resolverse mediante intercambios informales.</p>
+        <p>Las conversaciones informales son parte de cualquier organización y cumplen funciones importantes. Permiten compartir experiencias, transmitir conocimientos y pedir ayuda.</p>
+        <p>Pero cuando pasan a ser el principal espacio para conocer decisiones o resolver problemas, también generan incertidumbre y desigualdades en el acceso a la información.</p>
+        <p>El desafío es recuperar espacios colectivos donde el trabajo pueda discutirse, organizarse y mejorarse entre quienes lo realizan.</p>
+      </div>
+
+      <div class="subblock">
+        <h3>Recuperar espacios para conversar sobre el trabajo</h3>
+        <p>Las condiciones materiales también organizan el trabajo cotidiano. Permiten compartir información, construir acuerdos, anticipar dificultades, aprovechar la experiencia acumulada de los equipos y abordar colectivamente los problemas que aparecen en la práctica cotidiana.</p>
+        <div class="medidas-box">
+          <span class="mb-title">Medidas que podrían impulsarse</span>
+          <ul class="medidas-list">
+            <li>Reinstalar reuniones periódicas de equipo.</li>
+            <li>Recuperar espacios de intercambio entre equipos y jefaturas para discutir aspectos de la organización del trabajo y realizar seguimiento de los acuerdos.</li>
+            <li>Generar instancias de encuentro entre sectores que hoy tienen pocas oportunidades de intercambio.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subblock">
+        <h3>Construir espacios colectivos</h3>
+        <p>Las instancias de encuentro también fortalecen la organización del colectivo de trabajo. Permiten intercambiar experiencias, construir redes de apoyo y generar mejores condiciones para afrontar los problemas cotidianos.</p>
+        <p>Estos espacios también forman parte de las condiciones que sostienen el trabajo colectivo.</p>
+        <div class="medidas-box">
+          <span class="mb-title">Medidas que podrían impulsarse</span>
+          <ul class="medidas-list">
+            <li>Reconocer el valor de las instancias colectivas de encuentro e intercambio como parte de las condiciones de trabajo.</li>
+            <li>Favorecer oportunidades de integración entre los distintos sectores de la Facultad.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="back-link-wrap">
+    <a class="back-link" href="#mapa">↑ Volver al mapa</a>
+  </div>
+</div>
+
+<!-- ═══════════════════ CIERRE ═══════════════════ -->
+<section class="cierre">
+  <div class="wrap">
+    <span class="cierre-kicker">Una agenda para impulsar</span>
+    <h2>Esto no cierra una discusión. La organiza.</h2>
+    <p>Estas propuestas no buscan ofrecer respuestas definitivas ni resolver todos los problemas al mismo tiempo.</p>
+    <p>Buscan construir una agenda compartida para que AFFUR pueda impulsar, en los distintos ámbitos de negociación, transformaciones en las condiciones de trabajo a partir de lo que surgió del relevamiento.</p><p>La agenda seguirá construyéndose con los aportes del colectivo y con las discusiones que vayan surgiendo durante su implementación.</p>
+    <div class="cierre-rule"></div>
+    <p class="cierre-final">El relevamiento terminó. La agenda empieza ahora.</p>
+  </div>
+</section>
+
+<footer>
+  <p>AFFUR · Facultad de Psicología</p>
+  <p>Agenda de propuestas para discusión con el colectivo afiliado · 2026</p>
+</footer>
+
+
+
+</body></html>
